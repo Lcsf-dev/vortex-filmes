@@ -99,7 +99,7 @@ function obterTextoIdioma(filme) {
 function criarCartaoFilme(filme) {
     const artigo = criarElemento("article", "");
     const botao = criarElemento("button", "cartao-filme");
-    const capa = criarElemento("img", "");
+    const capa = criarElemento("img", filme.categoria === "Documentário" ? "capa-documentario" : "");
     const informacoes = criarElemento("div", "informacoes-cartao");
     const icone = criarElemento("span", "abrir-cartao", "▶");
 

@@ -411,6 +411,10 @@ body {
     background: #142a46;
 }
 
+.cartao-filme .capa-documentario {
+    object-fit: contain;
+}
+
 .informacoes-cartao {
     position: relative;
     padding: 14px 12px;
